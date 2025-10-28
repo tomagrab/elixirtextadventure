@@ -1,4 +1,4 @@
-defmodule Elixirtextadventure do
+defmodule ElixirTextAdventure do
   @moduledoc """
   The main module for the Elixir Text Adventure game.
   """
@@ -12,11 +12,11 @@ defmodule Elixirtextadventure do
       {Task, fn -> main() end}
     ]
 
-    options = [strategy: :one_for_one, name: Elixirtextadventure.Supervisor]
+    options = [strategy: :one_for_one, name: ElixirTextAdventure.Supervisor]
     Supervisor.start_link(children, options)
   end
 
   def main(_args \\ []) do
-    MainMenu.display_menu()
+    Menu.MainMenu.display_menu()
   end
 end

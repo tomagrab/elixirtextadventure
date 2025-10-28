@@ -15,18 +15,18 @@ defmodule Game do
     player_name = IO.gets("Tell me, #{default_name}, what is your name?\n") |> String.trim()
 
     # Initialize the game state with the player
-    {:ok, player} = GameState.new_game(player_name)
+    {:ok, player} = State.GameState.new_game(player_name)
 
     IO.puts("Welcome, #{player.name}!")
 
-    GameState.set_status(:in_game)
-    GameState.set_scene(:awakening)
+    State.GameState.set_status(:in_game)
+    State.GameState.set_scene(:awakening)
 
     game_loop()
   end
 
   def game_loop do
-    state = GameState.get_state()
+    state = State.GameState.get_state()
 
     case state.status do
       :in_game ->

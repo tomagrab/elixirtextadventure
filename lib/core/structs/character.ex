@@ -1,4 +1,4 @@
-defmodule Character do
+defmodule Structs.Character do
   @moduledoc """
   Documentation for `Character`.
   """
@@ -16,5 +16,5 @@ defmodule Character do
             max_defense: 5,
             gold: 0,
             max_gold: 1000,
-            inventory: %Inventory{}
+            inventory: %Structs.Inventory{}
 end

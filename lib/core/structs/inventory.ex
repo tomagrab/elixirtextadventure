@@ -1,4 +1,4 @@
-defmodule Inventory do
+defmodule Structs.Inventory do
   @moduledoc """
   Documentation for `Inventory`.
   """
@@ -7,7 +7,7 @@ defmodule Inventory do
   Represents a player's inventory containing multiple items.
   """
 
-  defstruct items: [%InventoryItem{}],
+  defstruct items: [%Structs.InventoryItem{}],
             max_capacity: 20,
             current_weight: 0.0,
             max_weight: 100.0

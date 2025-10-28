@@ -1,4 +1,4 @@
-defmodule InventoryItem do
+defmodule Structs.InventoryItem do
   @moduledoc """
   Documentation for `InventoryItem`.
   """

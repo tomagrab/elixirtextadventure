@@ -1,4 +1,4 @@
-defmodule Choice do
+defmodule Structs.Choice do
   @moduledoc """
   Documentation for `Choice`.
   """
@@ -14,7 +14,7 @@ defmodule Choice do
   Creates a new Choice struct.
   """
   def new(numeric_value, display_text, action) do
-    %Choice{
+    %Structs.Choice{
       numeric_value: numeric_value,
       display_text: display_text,
       action: action

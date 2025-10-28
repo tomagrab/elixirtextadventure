@@ -1,4 +1,4 @@
-defmodule GameState do
+defmodule State.GameState do
   @moduledoc """
   GenServer that manages the global game state including player character,
   current scene, and game status.
@@ -102,7 +102,7 @@ defmodule GameState do
 
   @impl true
   def init(:ok) do
-    initial_state = %GameStateStruct{
+    initial_state = %Structs.GameStateStruct{
       player: nil,
       current_scene: :main_menu,
       status: :main_menu,
@@ -114,7 +114,7 @@ defmodule GameState do
 
   @impl true
   def handle_call({:new_game, player_name}, _from, _state) do
-    new_player = %Character{
+    new_player = %Structs.Character{
       name: player_name,
       health: 100,
       max_health: 100,
@@ -235,7 +235,7 @@ defmodule GameState do
 
   @impl true
   def handle_cast(:reset, _state) do
-    initial_state = %GameStateStruct{
+    initial_state = %Structs.GameStateStruct{
       player: nil,
       current_scene: :main_menu,
       status: :main_menu,

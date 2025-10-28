@@ -1,4 +1,4 @@
-defmodule GameStateStruct do
+defmodule Structs.GameStateStruct do
   @moduledoc """
   Documentation for `GameState`.
   """
@@ -7,8 +7,8 @@ defmodule GameStateStruct do
   Represents the overall state of the game including player stats, inventory, and current scene.
   """
 
-  defstruct player: %Character{},
-            current_scene: %Scene{},
-            scenes_visited: [%Scene{}],
-            status: %GameStateStatus{}
+  defstruct player: %Structs.Character{},
+            current_scene: %Structs.Scene{},
+            scenes_visited: [%Structs.Scene{}],
+            status: %Structs.GameStateStatus{}
 end

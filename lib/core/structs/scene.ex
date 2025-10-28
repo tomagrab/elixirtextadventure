@@ -1,4 +1,4 @@
-defmodule Scene do
+defmodule Structs.Scene do
   @moduledoc """
   Documentation for `Scene`.
   """

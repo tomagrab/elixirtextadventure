@@ -1,4 +1,4 @@
-defmodule Dialogue do
+defmodule Structs.Dialogue do
   @moduledoc """
   Documentation for `Dialogue`.
   """

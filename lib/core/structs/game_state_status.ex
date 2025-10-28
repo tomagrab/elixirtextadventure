@@ -1,4 +1,4 @@
-defmodule GameStateStatus do
+defmodule Structs.GameStateStatus do
   @moduledoc """
   Documentation for `GameStateStatus`.
   """
