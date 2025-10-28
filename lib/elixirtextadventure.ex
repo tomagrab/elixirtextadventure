@@ -8,7 +8,7 @@ defmodule ElixirTextAdventure do
   @impl true
   def start(_start_type, _start_args) do
     children = [
-      {GameState, []},
+      {State.GameState, []},
       {Task, fn -> main() end}
     ]
 

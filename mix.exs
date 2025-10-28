@@ -1,4 +1,4 @@
-defmodule Elixirtextadventure.MixProject do
+defmodule ElixirTextAdventure.MixProject do
   use Mix.Project
 
   def project do
@@ -21,7 +21,7 @@ defmodule Elixirtextadventure.MixProject do
   # Run "mix help compile.app" to learn about applications.
   def application do
     [
-      mod: {Elixirtextadventure, []},
+      mod: {ElixirTextAdventure, []},
       extra_applications: [:logger]
     ]
   end

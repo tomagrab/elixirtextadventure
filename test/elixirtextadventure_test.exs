@@ -1,8 +1,8 @@
 defmodule ElixirtextadventureTest do
   use ExUnit.Case
-  doctest Elixirtextadventure
+  doctest ElixirTextAdventure
 
   test "greets the world" do
-    assert Elixirtextadventure.hello() == :world
+    assert ElixirTextAdventure.hello() == :world
   end
 end
