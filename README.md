@@ -1,21 +1,17 @@
-# Elixirtextadventure
+# Elixir Text Adventure
 
-**TODO: Add description**
+I'm learning Elixir and I suck at it, so I decided to make a text adventure game for practice.
+
+Uh, currently there's no real features... or game loop... or anything resembling a game... but eh, it's about the journey, right?
+
+You can enter a name for your character, so that's pretty rad.
 
 ## Installation
 
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `elixirtextadventure` to your list of dependencies in `mix.exs`:
+Download the repo, then consult the following:
 
-```elixir
-def deps do
-  [
-    {:elixirtextadventure, "~> 0.1.0"}
-  ]
-end
-```
+- [Elixir Docs](https://elixir-lang.org/docs.html)
+- [Hex Docs](https://hexdocs.pm/elixir/introduction.html)
+- [Elixir School](https://elixirschool.com/en/lessons/basics/basics)
 
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at <https://hexdocs.pm/elixirtextadventure>.
-
+I'm a dumb Elixir n00b, so I can't help you much beyond that. Sorry!
