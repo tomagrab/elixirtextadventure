@@ -1,4 +1,4 @@
-defmodule AwakeningScene do
+defmodule Scenes.AwakeningScene do
   @moduledoc """
   Documentation for `AwakeningScene`.
   """

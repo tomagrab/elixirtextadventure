@@ -31,10 +31,14 @@ defmodule Game do
     case state.status do
       :in_game ->
         process_current_scene(state.current_scene)
+        game_loop()
 
       :game_over ->
         IO.puts("Game Over! Thanks for playing.")
         :ok
+
+      :main_menu ->
+        Menu.MainMenu.display_menu()
 
       _ ->
         IO.puts("Unknown game state.")

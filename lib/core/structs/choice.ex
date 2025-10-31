@@ -10,6 +10,12 @@ defmodule Structs.Choice do
             display_text: "Choice 1",
             action: nil
 
+  @type t :: %__MODULE__{
+    numeric_value: integer(),
+    display_text: String.t(),
+    action: function() | nil
+  }
+
   @doc """
   Creates a new Choice struct.
   """
