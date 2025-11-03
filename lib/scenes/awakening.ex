@@ -1,21 +1,25 @@
 defmodule Scenes.AwakeningScene do
   @moduledoc """
-  Documentation for `AwakeningScene`.
+  The awakening scene where the player first wakes up in the crater.
+  This is typically the first scene after character creation.
   """
 
   @doc """
-  Presents the awakening scene to the player.
-
-  ## Examples
-
-      iex> AwakeningScene.start()
-      "You awaken in a dark room..."
-
+  Starts the awakening scene.
   """
   def start do
-    IO.puts("You awaken in a dark room, the air thick with mystery.")
-    IO.puts("As your eyes adjust, you notice a faint light coming from a doorway.")
-    IO.puts("What will you do next?")
-    # Further scene logic can be added here
+    scene = build_scene()
+
+    # Execute on_enter callback
+    Structs.Scene.on_enter(scene)
+
+    # Display the scene
+    Structs.Scene.display(scene)
+
+    # Present choices and get player input
+    Structs.Scene.present_choices(scene)
+
+    # Execute on_exit callback
+    Structs.Scene.on_exit(scene)
   end
 end
